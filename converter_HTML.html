@@ -224,7 +224,7 @@ function insertThisInThere(thisChar, thereId) {
     function convertColemakQwerty(txt, flag) {
         //                `-row       | tab-row    | CL-row    |Sh-row    | SH-`-row  | SH-tab-row | SH-CL-row | SH-Sh-row
         var qwerty     = "`1234567890-=qwertyuiop[]\\asdfghjkl;'zxcvbnm,./~!@#$%^&*()_+QWERTYUIOP{}|ASDFGHJKL:\"ZXCVBNM<>?";
-        var colemak    = "`1234567890-=qwfpgjluy;[]\\arstdhneio'zxcvbkm,./~!@#$%^&*()_+QWFPGJLUY:{}|ARSTDHNEIO\"ZXCVBKM<>?";
+        var colemak    = "`1234567890-=qwfpgjluy;[]\\arstdhneio'zxcvbkm,./~!@#$%^&*()_+QWFPGJLUY:{}|ARSTDHNEIO\"ZXCVBKM<>?~¡ºª¢€ħðþ‘’–×äåãø˛đłúüö«»~á`ß'\"ˇñéíóõæ^çœ˘°¯¸˙¿~¹²³£¥ĦÐÞ“”—÷ÄÅÃØ~ĐŁÚÜÖ‹›~Á~ẞ˝~~ÑÉÍÓÕÆ~ÇŒ~~~~~~";
         var rulemak    = "ё1234567890-ъяжфпгйлуыюшщэарстдчнеиоьзхцвбкм,./Ё!\"№;%:?*()_ЪЯЖФПГЙЛУЫЮШЩЭАРСТДЧНЕИОЬЗХЦВБКМ;:?";
         var colemak_dh = "`1234567890-=qwfpbjluy;[]\\arstgmneio'zxcdvkh,./~!@#$%^&*()_+QWFPBJLUY:{}|ARSTGMNEIO\"ZXCDVKH<>?";
         var workman    = "`1234567890-=qdrwbjfup;[]\\ashtgyneoi'zxmcvkl,./~!@#$%^&*()_+QDRWBJFUP:{}|ASHTGYNEOI\"ZXMCVKL<>?";
@@ -232,6 +232,7 @@ function insertThisInThere(thisChar, thereId) {
         var engram     = "[1234567890]/byou'\"ldwvz#@ciea,.htsnqgxjk-?rmfp{|=~+<>^&%*}\\BYOU()LDWVZ$`CIEA;:HTSNQGXJK_!RMFP";
 		var diktor     = "ё1234567890*=цья,.звкдчшщ\\уиеоалнтсрйфэхыюбмпгжЁЪЬ№%:;-\"()_+ЦъЯ?!ЗВКДЧШЩ\\УИЕОАЛНТСРЙФЭХЫЮБМПГЖ";
 		var asuka123   = "`１２３４５６７８９０－，．「ー,入び％消逃とはぽ」左きしうてぎゆんいかたほ・じちにりぶゃっょゅさ下｛［］｝゛無’＊￥／＋＾｜ぃひけぁぅヴ！よふへ）右だあがばぇずるすまでげ家ぜねせぴぉやえ、。？上！”＃＄％＆無゜＞＜＝＿無（べれぺ～ぢぬどめぞご前わおならぷづくのこそろ終ぱぐみざ＊むをつもぼ次！”＃＄％＆’（）無＝～｜ＱＷＥＲＴＹＵＩＯＰ＠｛ＡＳＤＦＧＨＪＫＬ；：｝ＺＸＣＶＢＮＭ，．／＿"
+		var neo2       = "^1234567890-`xvlcwkhgfqßúiaeosnrtdyüöäpzbm,.jˇ°§ℓ»«$€„“”—¸XVLCWKHGFQẞ~UIAEOSNRTDYÜÖÄPZBM–•J"  
         var custom1 = document.getElementById('custom_txt').value
         var custom2 = document.getElementById('custom2_txt').value
         console.log(custom1)
