@@ -31,6 +31,11 @@
         <option value="rulemak">Rulemak</option>
 		<option value="engram">Engram</option>
 		<option value="diktor">Diktor</option>
+        <option value="dvorak">Neo2</option>
+        <option value="rulemak">Bone</option>
+		<option value="diktor">BEPO</option>
+		<option value="engram">Asuka123</option>
+		<option value="diktor">Lulua</option>
         <option value="custom1">Custom 1</option>
         <option value="custom2">Custom 2</option>
     </select>
@@ -46,6 +51,11 @@
         <option value="dvorak">Dvorak</option>
 		<option value="engram">Engram</option>
         <option value="diktor">Diktor</option>
+		<option value="dvorak">Neo2</option>
+        <option value="rulemak">Bone</option>
+		<option value="diktor">BEPO</option>
+		<option value="engram">Asuka123</option>
+		<option value="diktor">Lulua</option>
         <option value="custom1">Custom 1</option>
         <option value="custom2">Custom 2</option>
     </select>
@@ -97,7 +107,7 @@ function addThemeMetaTag() {
     
 <script>
     function updateContent() {
-        fullNames = {qwerty: 'QWERTY', colemak: 'Colemak', colemak_dh: 'Colemak-DH', workman: 'Workman', rulemak: 'Rulemak', dvorak: 'Dvorak', engram: 'Engram', diktor: 'Diktor', custom1: 'Custom 1', custom2: 'Custom 2'};
+        fullNames = {qwerty: 'QWERTY', colemak: 'Colemak', colemak_dh: 'Colemak-DH', workman: 'Workman', rulemak: 'Rulemak', dvorak: 'Dvorak', engram: 'Engram', diktor: 'Diktor', neo2: 'Neo2', bone: 'Bone', bepo: 'BEPO', asuka123: 'Asuka123', lulua: 'Lulua', custom1: 'Custom 1', custom2: 'Custom 2'};
         const layoutsValue = document.getElementById('layouts').value;
         const layoutsToValue = document.getElementById('layoutsTo').value;
         document.getElementById('instruction_txt_1').textContent = `Type here to convert from ${fullNames[layoutsValue]} to ${fullNames[layoutsToValue]}:`;
@@ -235,7 +245,7 @@ function insertThisInThere(thisChar, thereId) {
 		var asuka123   = "`１２３４５６７８９０－，．「ー,入び％消逃とはぽ」左きしうてぎゆんいかたほ・じちにりぶゃっょゅさ下｛［］｝゛無’＊￥／＋＾｜ぃひけぁぅヴ！よふへ）右だあがばぇずるすまでげ家ぜねせぴぉやえ、。？上！”＃＄％＆無゜＞＜＝＿無（べれぺ～ぢぬどめぞご前わおならぷづくのこそろ終ぱぐみざ＊むをつもぼ次！”＃＄％＆’（）無＝～｜ＱＷＥＲＴＹＵＩＯＰ＠｛ＡＳＤＦＧＨＪＫＬ；：｝ＺＸＣＶＢＮＭ，．／＿";
 		var neo2       = "^1234567890-`xvlcwkhgfqß´úiaeosnrtdyüöäpzbm,.jˇ°§ℓ»«$€„“”—¸XVLCWKHGFQẞ~ UIAEOSNRTDYÜÖÄPZBM–•J";
 		var bone       = "^1234567890-`jduaxphlmwß'ctieobnrsgqfvüäöyz,.kˇ°§ℓ»«$€„“”—¸JDUAXPHLMWẞ~ CTIEOBNRSGQFVÜÄÖYZ–•K";
-		var lulua      = "١٢٣٤٥٦٧٨٩٠ثطفةٔقدعحضءظبماوترلينسصذىجشٕهزكخغ$& ~^\@"])}{([*…?%-؛:؟»«.،!|_`+>'›‹=<#;";
+		var lulua      = "١٢٣٤٥٦٧٨٩٠ثطفةٔقدعحضءظبماوترلينسصذىجشٕهزكخغ$& ~^\\@\"])}{([*…?%-؛:؟»«.،!|_`+>'›‹=<#;";
         var custom1 = document.getElementById('custom_txt').value
         var custom2 = document.getElementById('custom2_txt').value
         console.log(custom1)
@@ -272,6 +282,21 @@ function insertThisInThere(thisChar, thereId) {
 		if (layoutFrom == "diktor") {
             layoutFrom = diktor
         }
+        if (layoutFrom == "neo2") {
+            layoutFrom = neo2
+        }
+        if (layoutFrom == "bone") {
+            layoutFrom = bone
+        }
+        if (layoutFrom == "bepo") {
+            layoutFrom = bepo
+        }
+		if (layoutFrom == "asuka123") {
+            layoutFrom = asuka123
+        }
+		if (layoutFrom == "lulua") {
+            layoutFrom = lulua
+        }
         if (layoutTo == "qwerty") {
             layoutTo = qwerty
         }
@@ -301,6 +326,21 @@ function insertThisInThere(thisChar, thereId) {
         }
 		if (layoutTo == "diktor") {
             layoutTo = diktor
+        }
+		if (layoutTo == "neo2") {
+            layoutTo = Neo2
+        }
+		if (layoutTo == "bone") {
+            layoutTo = bone
+        }
+		if (layoutTo == "bepo") {
+            layoutTo = bepo
+        }
+		if (layoutTo == "asuka123") {
+            layoutTo = asuka123
+        }
+		if (layoutTo == "lulua") {
+            layoutTo = lulua
         }
 
         var conv = (flag == true ? strtr(txt, layoutTo, layoutFrom) : strtr(txt, layoutFrom, layoutTo));
